@@ -104,3 +104,80 @@
  .home-deco .closing h2{margin-left:auto;margin-right:auto}
  .home-deco footer{text-align:center;justify-content:center;align-items:center}
 }
+
+.holiday-product{margin:0;display:flex;flex-direction:column;gap:8px;background:transparent}
+.holiday-product img{object-fit:contain;width:100%;height:calc(100% - 32px);min-height:0}
+.holiday-product figcaption{font-size:11px;line-height:1.4;text-align:center;color:var(--casablanca-red);padding:0 8px}
+.holiday-contact{display:block!important;margin-top:16px;font-size:12px;line-height:1.6}
+.holiday-contact a{color:inherit}
+
+.delivery-minivan{position:relative;display:block;width:154px;margin:12px auto 16px;padding-left:14px}
+.delivery-minivan img{display:block;width:140px;height:auto}
+.delivery-minivan i,.delivery-minivan i:before,.delivery-minivan i:after{position:absolute;height:2px;background:#27211c;border-radius:3px;content:"";width:19px;left:0;top:43%}
+.delivery-minivan i:before{left:-5px;top:-8px;width:25px}
+.delivery-minivan i:after{left:3px;top:8px;width:14px}
+
+/* Consistent icon placement and natural text flow across every slide. */
+.feature-slide{height:auto;min-height:570px;align-items:center;padding:32px 0;gap:40px}
+.feature-copy{display:flex;flex-direction:column;align-items:flex-start;align-self:center;min-height:490px;gap:0}
+.feature-icon{position:relative;display:flex;align-items:center;justify-content:center;width:140px;height:72px;flex:0 0 72px;margin:0 0 16px}
+.feature-icon img{display:block;max-width:120px;max-height:68px;width:auto;height:auto;object-fit:contain}
+.feature-icon.van-icon img{max-width:128px}
+.feature-icon.santa-icon img{max-width:65px}
+.feature-icon.thunderstorm-icon img{max-width:90px}
+.feature-copy .eyebrow{margin:0 0 12px;min-height:18px}
+.feature-copy h1,.feature-copy h2{margin:0 0 18px;min-height:112px;font-size:52px}
+.feature-description{margin:0 0 16px;max-width:520px}
+.feature-copy>.button,.feature-copy>.collaboration-actions{margin-top:auto}
+.collaboration-actions{display:flex}
+.feature-image-link{align-self:center;width:100%;max-width:340px;height:400px}
+.holiday-product img{height:calc(100% - 40px)}
+.van-speed-lines,.van-speed-lines:before,.van-speed-lines:after{position:absolute;content:"";width:16px;height:2px;background:#27211c;border-radius:2px;left:-1px;top:33px}
+.van-speed-lines:before{width:22px;left:-5px;top:-7px}
+.van-speed-lines:after{width:12px;left:3px;top:7px}
+@media(max-width:1050px) and (min-width:701px){.feature-slide{gap:24px;min-height:590px}.feature-copy h1,.feature-copy h2{font-size:43px;min-height:96px}.feature-image-link{max-width:260px;height:340px}.feature-copy{min-height:510px}}
+@media(max-width:700px){.feature-slide{min-height:0;gap:24px;padding:28px 0 20px}.feature-copy{min-height:0;align-items:center;text-align:center}.feature-icon{margin:0 auto 16px}.feature-copy h1,.feature-copy h2{font-size:46px;min-height:0;margin-bottom:17px}.feature-copy .eyebrow{min-height:0}.feature-copy>.button,.feature-copy>.collaboration-actions{margin-top:0}.feature-image-link{width:224px;height:300px}.holiday-product img{height:calc(100% - 40px)}}
+
+.feature-copy{align-self:start}
+
+@media(max-width:700px){.feature-copy h1,.feature-copy h2,.feature-copy .eyebrow,.feature-copy .feature-description{align-self:center;text-align:center}}
+
+/* Compact phone layout while retaining the desktop icon arrangement. */
+@media(max-width:700px){
+ .home-features{padding-inline:18px}
+ .feature-slide{padding:22px 0 16px;gap:16px;grid-template-columns:minmax(0,1fr);height:auto;min-height:0}
+ .feature-copy{width:100%;min-height:0;align-items:center}
+ .feature-icon{width:110px;height:48px;flex-basis:48px;margin:0 auto 10px}
+ .feature-icon img{max-height:46px;max-width:94px}
+ .feature-icon.van-icon img{max-width:100px}
+ .feature-icon.santa-icon img{max-width:45px}
+ .feature-icon.thunderstorm-icon img{max-width:70px}
+ .van-speed-lines{left:0;top:23px;width:12px}
+ .feature-copy .eyebrow{font-size:9px;letter-spacing:.09em;line-height:1.5;margin:0 0 10px;max-width:100%;text-align:center}
+ .feature-copy h1,.feature-copy h2{font-size:clamp(34px,9vw,43px);line-height:1.05;margin:0 auto 14px;min-height:0;align-self:center;text-align:center}
+ .feature-copy .feature-description{font-size:14px;line-height:1.55;margin:0 auto 12px;max-width:390px;align-self:center}
+ .feature-copy>.button,.feature-copy>.collaboration-actions{align-self:center;justify-self:center;margin:4px auto 0}
+ .feature-copy .button{font-size:11px;padding:12px 15px}
+ .feature-copy .holiday-contact{margin:12px auto 0;font-size:11px;text-align:center}
+ .feature-slide>.feature-image-link{width:min(240px,100%);height:245px;max-width:100%;margin:0 auto;justify-self:center;align-self:center}
+ .feature-slide>.holiday-product{height:280px;gap:6px}
+ .holiday-product img{height:calc(100% - 36px)}
+ .holiday-product figcaption{font-size:10px;line-height:1.4}
+ .carousel-controls{padding:3px 0 12px;min-height:36px}
+}
+
+.spotlight-icon>span{font-size:64px;line-height:1;color:#b68a32;text-shadow:0 2px 0 #ead6a0}
+.flavour-teaser-art{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at center,#eedeb9 0%,transparent 70%)}
+.flavour-teaser-art>img{position:relative;z-index:2;width:64%;height:85%;object-fit:contain;align-self:center;filter:drop-shadow(0 6px 7px #48202b22)}
+.mystery-bag{position:absolute;top:24%;width:30%;height:57%;background:linear-gradient(110deg,#302333,#5a3b59 48%,#241c29);clip-path:polygon(7% 0,93% 0,97% 8%,94% 20%,100% 94%,94% 100%,6% 100%,0 94%,6% 20%,3% 8%);display:flex;align-items:center;justify-content:center;z-index:1;border-top:5px solid #a18458}
+.mystery-left{left:1%;transform:rotate(-8deg)}
+.mystery-right{right:1%;transform:rotate(8deg)}
+.mystery-bag b{font-family:Georgia,serif;font-size:58px;font-weight:400;color:#e4c68b}
+.teaser-caption{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:12px;color:#80252a;letter-spacing:.04em}
+@media(max-width:700px){.spotlight-icon>span{font-size:45px}.feature-slide>.flavour-teaser-art{height:280px;width:min(280px,100%)}.mystery-bag b{font-size:42px}.teaser-caption{font-size:11px}}
+
+.feature-icon.dressed-up-icon img{max-width:80px;max-height:68px}
+@media(max-width:700px){.feature-icon.dressed-up-icon img{max-width:56px;max-height:46px}}
+
+/* Party bag uses the shared carousel image and icon dimensions. */
+.party-bag-product{display:flex;flex-direction:column;margin:0;gap:8px}.party-bag-product img{width:100%;height:calc(100% - 36px);object-fit:contain}.party-bag-product figcaption{font-size:10px;line-height:1.4;text-align:center;color:#786447}.feature-icon.coming-soon-icon img{max-width:120px;max-height:68px}@media(max-width:700px){.feature-icon.coming-soon-icon img{max-width:94px;max-height:46px}}
