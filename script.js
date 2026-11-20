@@ -73,3 +73,13 @@ document.querySelectorAll('.popcorn-smile').forEach((popcorn) => {
 
   popcorn.addEventListener('click', scatterPopcorn);
 });
+
+const contactForm = document.querySelector('.contact-form[data-live-action]');
+
+if (contactForm && window.location.origin === 'https://casablancapopcorn.com') {
+  contactForm.action = contactForm.dataset.liveAction;
+  contactForm.querySelector('button[type="submit"]').disabled = false;
+  contactForm.querySelector('[data-contact-form-note]').hidden = true;
+} else if (contactForm) {
+  contactForm.addEventListener('submit', (event) => event.preventDefault());
+}

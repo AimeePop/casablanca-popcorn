@@ -79,11 +79,10 @@ nav a:hover,nav a[aria-current="page"],footer a:hover,.text-link:hover{text-deco
 .supplier h2{margin-top:0;margin-bottom:28px;color:var(--yellow);font-family:var(--display);font-size:clamp(50px,7.5vw,100px);font-weight:400;line-height:.94}
 .supplier>p:not(.eyebrow){font-size:clamp(18px,2vw,22px);line-height:1.55;margin-bottom:28px}
 .supplier .text-link{color:var(--yellow)}
-.contact-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,500px);gap:clamp(42px,7vw,110px);align-items:center;background:linear-gradient(132deg,#ed3831,var(--casablanca-red),var(--deep-red))}
+.contact-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:48px;align-items:center;background:linear-gradient(132deg,#ed3831,var(--casablanca-red),var(--deep-red))}
 .contact-hero-copy{min-width:0}
-.content-hero .contact-heading{font-size:clamp(46px,6.2vw,96px);white-space:nowrap}
-.contact-popcorn-smile{position:relative;left:auto;top:auto;display:block;width:clamp(88px,8vw,118px);margin:28px 0 0;transform:rotate(7deg) scale(1.05)}
-.contact-photo{width:100%;transform:rotate(-1deg)}
+.content-hero .contact-heading{font-size:clamp(46px,6.2vw,96px);overflow-wrap:anywhere}
+.contact-photo{width:100%;max-width:500px;justify-self:center;transform:rotate(-1deg)}
 .contact-photo img{height:auto;aspect-ratio:1;object-fit:cover;object-position:70% center}
 .contact-grid{background:var(--yellow)}
 .contact-grid h2{font-size:clamp(48px,6vw,80px);color:var(--deep-red);margin-bottom:22px}
@@ -119,7 +118,7 @@ footer div{display:flex;gap:22px}
 .content-hero{padding-block:78px}
 .contact-hero{grid-template-columns:1fr;gap:48px}
 .content-hero .contact-heading{font-size:clamp(38px,10vw,58px)}
-.contact-photo{width:92%;justify-self:end}
+.contact-photo{width:92%}
 footer{flex-direction:column;align-items:center;text-align:center}
 }
 
@@ -179,7 +178,7 @@ footer{flex-direction:column;align-items:center;text-align:center}
 .contact-hero .contact-photo-current img{height:auto;max-height:none;object-fit:contain}
 
 .contact-hero .contact-photo-current img{aspect-ratio:auto}
-@media(min-width:761px){.contact-hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,5vw,75px);padding:65px 6vw 80px}.contact-photo-current{max-width:365px;justify-self:center}.contact-hero .lead{font-size:clamp(19px,2vw,26px);line-height:1.5}}
+@media(min-width:820px){.contact-hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,5vw,75px);padding:65px 6vw 80px}.contact-photo-current{max-width:365px;justify-self:center}.contact-hero .lead{font-size:clamp(19px,2vw,26px);line-height:1.5}}
 
 /* Kitchen-led About page introduction. */
 .kitchen-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,75px);align-items:center;padding:65px 6vw 75px}
@@ -205,10 +204,6 @@ footer{flex-direction:column;align-items:center;text-align:center}
 
 .signature-pair{background:var(--paper)}.signature-pair figcaption{text-align:center;color:var(--deep-red);font-family:var(--utility);font-size:13px;line-height:1.5;margin-top:12px;letter-spacing:.04em}
 
-/* Keep the interactive character on the copy column's centre line. */
-.contact-popcorn-smile{left:auto;top:auto;margin:28px auto 0}
-.contact-popcorn-smile:hover{animation:contact-character-pop .8s ease-in-out}
-@keyframes contact-character-pop{0%,100%{transform:rotate(7deg) scale(1.05)}35%{transform:rotate(-5deg) scale(1.16)}70%{transform:rotate(12deg) scale(1.1)}}
 
 /* Permanent introduction and local visitor information. */
 .local-intro{padding:64px max(8vw,24px);background:var(--paper);text-align:center;color:var(--ink,#282020)}

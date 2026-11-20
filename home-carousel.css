@@ -181,3 +181,174 @@
 
 /* Party bag uses the shared carousel image and icon dimensions. */
 .party-bag-product{display:flex;flex-direction:column;margin:0;gap:8px}.party-bag-product img{width:100%;height:calc(100% - 36px);object-fit:contain}.party-bag-product figcaption{font-size:10px;line-height:1.4;text-align:center;color:#786447}.feature-icon.coming-soon-icon img{max-width:120px;max-height:68px}@media(max-width:700px){.feature-icon.coming-soon-icon img{max-width:94px;max-height:46px}}
+
+/* Let each desktop feature balance its copy against a full image column. */
+@media (min-width: 701px) {
+  .feature-slide {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: clamp(24px, 5vw, 72px);
+    min-height: 464px;
+    padding-block: 32px;
+  }
+
+  .feature-copy,
+  .feature-copy h2 {
+    align-self: auto;
+    min-height: 0;
+  }
+
+  .feature-copy h2 {
+    font-size: clamp(38px, 4vw, 60px);
+  }
+
+  .feature-copy > .button,
+  .feature-copy > .collaboration-actions {
+    margin-top: 6px;
+  }
+
+  .feature-image-link {
+    width: 100%;
+    max-width: 490px;
+    height: clamp(275px, 31vw, 400px);
+  }
+}
+
+.feature-copy .button {
+  border-radius: 12px;
+}
+
+.shopping-slide .square-order-button {
+  gap: 22px;
+  padding: 14px 19px;
+  border: 1px solid #8c272b;
+  box-shadow: 3px 3px 0 #c59d49;
+  font-size: 13px;
+}
+
+.shopping-slide .square-order-button:hover {
+  background: #64191e;
+}
+
+.shopping-photo .delivery-art {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+}
+
+.shopping-slide .shopping-photo img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.shopping-slide .delivery-door-logo {
+  position: absolute;
+  top: 45%;
+  left: 30%;
+  width: 37%;
+  display: grid;
+  grid-template-columns: 28% minmax(0, 1fr);
+  align-items: center;
+  gap: 2%;
+}
+
+.shopping-slide .delivery-door-logo img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.hottie-photo .hottie-art {
+  position: relative;
+  aspect-ratio: 960 / 1286;
+  height: 100%;
+}
+
+/* Cover the screenshot's navigation arrows with nearby pixels from the photo. */
+.hottie-art::before,
+.hottie-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/classic-hottie-marilyn-reference.png") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.hottie-art::before {
+  transform: translateY(5.5%);
+  mask-image: radial-gradient(ellipse 4.4% 3.3% at 3.2% 44.4%, #000 73%, transparent);
+}
+
+.hottie-art::after {
+  transform: translateY(-5.5%);
+  mask-image: radial-gradient(ellipse 4.4% 3.3% at 95.8% 55.4%, #000 73%, transparent);
+}
+
+.hottie-photo img {
+  object-fit: contain;
+}
+
+.hottie-photo .hottie-bag {
+  position: absolute;
+  top: 58%;
+  left: 15%;
+  width: 38%;
+  height: auto;
+  transform: rotate(-13deg);
+  filter: drop-shadow(2px 6px 5px #0008);
+}
+
+/* Shared rectangular artwork area for the featured carousel. */
+.feature-slide > .feature-image-link {
+  width: 100%;
+  max-width: 490px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  background: var(--feature-frame-background, #000);
+  color: var(--feature-frame-text, #fff8e9);
+}
+
+.feature-slide:nth-child(even) {
+  --feature-frame-background: #fff8e9;
+  --feature-frame-text: #7d3430;
+}
+
+.feature-slide > .feature-image-link > img {
+  object-fit: contain;
+}
+
+.feature-slide > .holiday-product > img,
+.feature-slide > .party-bag-product > img {
+  flex: 1 1 0;
+  min-height: 0;
+  height: auto;
+}
+
+.feature-slide > .flavour-pair {
+  position: relative;
+  background: #10252e url("assets/flavour-pair-art-deco.jpg") center / cover no-repeat;
+}
+
+.flavour-pair figure {
+  position: absolute;
+  top: 6%;
+  left: 13%;
+  width: 49%;
+  height: 90%;
+  margin: 0;
+}
+
+.flavour-pair figure + figure {
+  left: 38%;
+}
+
+.flavour-pair img {
+  object-fit: contain;
+  filter: drop-shadow(2px 3px 4px #0009);
+}
+
+@media (max-width: 700px) {
+  .feature-slide > .feature-image-link {
+    width: min(320px, 100%);
+  }
+}

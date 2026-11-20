@@ -3,7 +3,39 @@ body .site-header{box-sizing:border-box;height:92px;padding:14px calc(max(32px,(
 body .site-header .brand{margin:0;flex-shrink:0}
 body .site-header .brand img{display:block;width:min(360px,48vw);height:auto}
 body .site-header nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(14px,2.8vw,40px);flex-wrap:nowrap}
-@media(max-width:1050px) and (min-width:701px){body .site-header{padding-inline:68px}}
+@media (min-width: 701px) {
+  body.home-deco .site-header {
+    padding-inline: max(32px, calc((100% - 1320px) / 2));
+  }
+
+  body:has(.contact-hero) .site-header {
+    --header-inset: max(8vw, 30px);
+  }
+
+  body:has(.kitchen-intro, .shop-heading) .site-header {
+    --header-inset: 7vw;
+  }
+
+  body:has(.halloween-hero, .gallery-hero) .site-header {
+    --header-inset: 8vw;
+  }
+
+  body .site-header {
+    padding-inline: var(--header-inset, 8vw);
+  }
+}
+
+@media (min-width: 820px) {
+  body:has(.contact-hero) .site-header {
+    --header-inset: 6vw;
+  }
+}
+
+@media (min-width: 851px) {
+  body:has(.kitchen-intro) .site-header {
+    --header-inset: 6vw;
+  }
+}
 @media(max-width:700px){
  body .site-header{height:auto;min-height:112px;padding:18px 24px;flex-direction:column;justify-content:center;gap:16px;text-align:center}
  body .site-header .brand{margin:0 auto}
