@@ -332,15 +332,12 @@
 .flavour-pair figure {
   position: absolute;
   top: 6%;
-  left: 13%;
-  width: 49%;
+  left: 20%;
+  width: 60%;
   height: 90%;
   margin: 0;
 }
 
-.flavour-pair figure + figure {
-  left: 38%;
-}
 
 .flavour-pair img {
   object-fit: contain;
